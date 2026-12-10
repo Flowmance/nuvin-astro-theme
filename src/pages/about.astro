@@ -1,0 +1,12 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import S01NavigationWrapperMain from "@/components/sections/about/S01NavigationWrapperMain.astro";
+import S02HeroForInner from "@/components/sections/about/S02HeroForInner.astro";
+import S03Section60 from "@/components/sections/about/S03Section60.astro";
+import S04ShowreelGrid from "@/components/sections/about/S04ShowreelGrid.astro";
+import S05Section60 from "@/components/sections/about/S05Section60.astro";
+import S06FooterMain from "@/components/sections/about/S06FooterMain.astro";
+---
+<Layout route="/about" title="About" description="" preloadImages={["/assets/images/new-enhance-photo-base-10.webp"]}>
+<S01NavigationWrapperMain /><S02HeroForInner /><section class="section video" data-wf--showreel-section--variant="lightbox"><div class="work-card for-light"><a class="work-card-link w-inline-block w-lightbox" href="#"><div class="main-image"><img alt="" class="image-bacgkround" fetchpriority="high" loading="eager" src="/assets/images/new-enhance-photo-base-10.webp"/><div class="tv-dots"></div></div><div class="play-effect"><div class="play-button"><img alt="" class="play-icon" loading="lazy" sizes="(max-width: 767px) 8px, 1vw" src="/assets/images/play-button.png" srcset="/assets/images/play-button-500.png 500w, /assets/images/play-button.png 512w" width="8"/></div><div class="text-block">Play Showreel</div></div></a></div><div class="trigger" data-w-id="168cff37-2251-0d67-a0ff-ae7e556d90c1"></div></section><S03Section60 /><S04ShowreelGrid /><S05Section60 /><S06FooterMain /><div class="cursor"></div>
+</Layout>

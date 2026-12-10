@@ -1,0 +1,13 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import S01NavigationWrapperMain from "@/components/sections/home/S01NavigationWrapperMain.astro";
+import S02Hero from "@/components/sections/home/S02Hero.astro";
+import S03SectionVideo from "@/components/sections/home/S03SectionVideo.astro";
+import S04SectionDark from "@/components/sections/home/S04SectionDark.astro";
+import S05Section from "@/components/sections/home/S05Section.astro";
+import S06SectionWithZIndex from "@/components/sections/home/S06SectionWithZIndex.astro";
+import S07FooterMain from "@/components/sections/home/S07FooterMain.astro";
+---
+<Layout route="/" title="" description="" preloadImages={["/assets/images/photo-shirt-m800.webp"]}>
+<S01NavigationWrapperMain /><S02Hero /><S03SectionVideo /><S04SectionDark /><S05Section /><S06SectionWithZIndex /><div class="cursor"></div><S07FooterMain />
+</Layout>
