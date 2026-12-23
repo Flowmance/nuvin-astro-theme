@@ -2065,9 +2065,7 @@ body {
   line-height: var(--line-height--line-height-small);
   font-weight: var(--font-weight--500);
   cursor: none;
-  --colors--fourth-color: #b7babe;
   --font--primary-font: Inter, sans-serif;
-  --colors--first-color: #212121;
   --font--p: 1.1rem;
   --line-height--line-height-small: 1;
   --font-weight--500: 500;
@@ -2086,21 +2084,15 @@ body {
   --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
   --font--second-font: Caveat, sans-serif;
   --divider--divider-small: 20px;
-  --colors--second-color: whitesmoke;
   --backdrop-filter--backdrop-size: 40px;
   --divider--divider-medium: 50px;
   --button--font-size: 14px;
-  --color--first-color: white;
-  --button--button-color: white;
   --divider--divider-extra-small: 10px;
   --line-height--line-height-extra-small: .7;
   --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-  --color--second-color: #000;
   --font--p-small: .9rem;
-  --colors--third-color: #ffffffb3;
   --button--round-corners: 3rem;
   --button--circle-round-corners: 10rem;
-  --backdrop-filter--blur-color: #f8f8f31a;
   --backdrop-filter--backdrop-size-second: 15px;
   --page-container--round-corners: .6rem;
   --divider--divider-large: 80px;
@@ -3483,9 +3475,7 @@ blockquote {
 }
 
 .body {
-  --colors--fourth-color: #b7babe;
   --font--primary-font: Inter, sans-serif;
-  --colors--first-color: #212121;
   --font--p: 1.1rem;
   --line-height--line-height-small: 1;
   --font-weight--500: 500;
@@ -3504,21 +3494,15 @@ blockquote {
   --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
   --font--second-font: Caveat, sans-serif;
   --divider--divider-small: 20px;
-  --colors--second-color: whitesmoke;
   --backdrop-filter--backdrop-size: 40px;
   --divider--divider-medium: 50px;
   --button--font-size: 14px;
-  --color--first-color: white;
-  --button--button-color: white;
   --divider--divider-extra-small: 10px;
   --line-height--line-height-extra-small: .7;
   --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-  --color--second-color: #000;
   --font--p-small: .9rem;
-  --colors--third-color: #ffffffb3;
   --button--round-corners: 3rem;
   --button--circle-round-corners: 10rem;
-  --backdrop-filter--blur-color: #f8f8f31a;
   --backdrop-filter--backdrop-size-second: 15px;
   --page-container--round-corners: .6rem;
   --divider--divider-large: 80px;
@@ -3753,9 +3737,7 @@ blockquote {
 
 @media screen and (max-width: 991px) {
   body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -3774,21 +3756,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
     --divider--divider-large: 80px;
@@ -4030,9 +4006,7 @@ blockquote {
   }
 
   .body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -4051,21 +4025,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .6rem;
     --divider--divider-large: 80px;
@@ -4094,9 +4062,7 @@ blockquote {
 
 @media screen and (max-width: 767px) {
   body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -4115,21 +4081,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
     --divider--divider-large: 80px;
@@ -4231,9 +4191,7 @@ blockquote {
   }
 
   .body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -4252,21 +4210,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
     --divider--divider-large: 80px;
@@ -4282,9 +4234,7 @@ blockquote {
 
 @media screen and (max-width: 479px) {
   body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -4303,21 +4253,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
     --divider--divider-large: 80px;
@@ -4597,9 +4541,7 @@ blockquote {
   }
 
   .body {
-    --colors--fourth-color: #b7babe;
     --font--primary-font: Inter, sans-serif;
-    --colors--first-color: #212121;
     --font--p: 1.1rem;
     --line-height--line-height-small: 1;
     --font-weight--500: 500;
@@ -4618,21 +4560,15 @@ blockquote {
     --page-margin--margin-30px\<deleted\|variable-6c1e3925-07e9-8131-6edf-36a407b4761d\>: 30px;
     --font--second-font: Caveat, sans-serif;
     --divider--divider-small: 20px;
-    --colors--second-color: whitesmoke;
     --backdrop-filter--backdrop-size: 40px;
     --divider--divider-medium: 50px;
     --button--font-size: 14px;
-    --color--first-color: white;
-    --button--button-color: white;
     --divider--divider-extra-small: 10px;
     --line-height--line-height-extra-small: .7;
     --page-margin--margin-100px\<deleted\|variable-cf05ab6e-af2d-3706-c5d9-acfd3ea83e39\>: 100px;
-    --color--second-color: #000;
     --font--p-small: .9rem;
-    --colors--third-color: #ffffffb3;
     --button--round-corners: 3rem;
     --button--circle-round-corners: 10rem;
-    --backdrop-filter--blur-color: #f8f8f31a;
     --backdrop-filter--backdrop-size-second: 15px;
     --page-container--round-corners: .4rem;
     --divider--divider-large: 80px;

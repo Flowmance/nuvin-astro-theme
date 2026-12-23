@@ -1,7 +1,7 @@
 {
   "name": "nuvin-astro",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Nuvin: a refined creative agency theme for Astro, by Flowmance.",
   "scripts": {
@@ -12,7 +12,7 @@
     "astro": "astro"
   },
   "engines": {
-    "node": "22.x"
+    "node": "^22.23.4 || ^24.0.0"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

@@ -16,7 +16,7 @@ A refined agency theme with a calm grey palette: a split-text hero, a logo ticke
 
 ## Requirements
 
-- Node.js **22.12 or newer** (LTS recommended): https://nodejs.org
+- Node.js **24** (LTS), or 22.23.4 and newer: https://nodejs.org
 - npm (comes with Node)
 
 ## Get started
@@ -95,9 +95,9 @@ Every page type scores 92 to 100 in all four Lighthouse categories (mobile and d
 
 Run `npm run build` and publish the `dist/` folder. Set `siteUrl` in `src/theme.config.ts` first.
 
-- **Vercel:** import the project (framework preset "Astro"). Build command `npm run build`, output directory `dist`. Node.js 22.x.
-- **Netlify:** build command `npm run build`, publish directory `dist`. Set `NODE_VERSION` to `22`.
-- **Cloudflare Pages:** framework preset "Astro". Build command `npm run build`, output directory `dist`. Set `NODE_VERSION` to `22`.
+- **Vercel:** import the project (framework preset "Astro"). Build command `npm run build`, output directory `dist`. Node.js 24.x.
+- **Netlify:** build command `npm run build`, publish directory `dist`. Set `NODE_VERSION` to `24`.
+- **Cloudflare Pages:** framework preset "Astro". Build command `npm run build`, output directory `dist`. Set `NODE_VERSION` to `24`.
 - **Any static host:** upload the contents of `dist/`. The site uses folder URLs (`/about/index.html`), and `dist/404.html` is the not-found page.
 
 ## Credits and licences
